@@ -1,0 +1,5 @@
+{
+  "name": "AI News Anchor Live",
+  "description": "A real-time, verified AI news report featuring a virtual teleprompter and professional voice synthesis using Gemini 2.5 Flash TTS and Google Search Grounding.",
+  "requestFramePermissions": []
+}
